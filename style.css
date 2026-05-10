@@ -1,0 +1,17 @@
+h1{
+    color: rgb(3, 72, 3);
+    text-decoration: underline;
+}
+span{
+    font-size: 2em;
+}
+.first{
+    text-decoration: underline;
+}
+h2{
+    text-decoration: underline;
+    color: rgb(3, 72, 3);
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
